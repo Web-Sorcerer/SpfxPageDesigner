@@ -1,0 +1,32 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "page-design-client-side-solution",
+    "id": "3c9d5e1a-2b47-4f86-a0d3-71e6c8b9f254",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": false,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "features": [
+      {
+        "title": "Page Design Application Customizer",
+        "description": "Seitendesign (CSS/JavaScript) direkt auf modernen Seiten bearbeiten.",
+        "id": "8a4e7c30-5d19-4b62-b3f8-0c2d9e6a1f47",
+        "version": "1.0.0.0",
+        "assets": {
+          "elementManifests": ["elements.xml"]
+        }
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/page-design-extension.sppkg"
+  }
+}

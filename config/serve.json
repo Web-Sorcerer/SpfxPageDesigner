@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/core-build/serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://{tenantDomain}/sites/{siteName}/SitePages/Home.aspx",
+      "customActions": {
+        "b6f1a2c4-7d3e-4a58-9c21-5e8f0a1d3b72": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "applyOnLoad": true
+          }
+        }
+      }
+    }
+  }
+}

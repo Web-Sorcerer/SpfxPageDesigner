@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+  <CustomAction
+    Title="PageDesignApplicationCustomizer"
+    Location="ClientSideExtension.ApplicationCustomizer"
+    ClientSideComponentId="b6f1a2c4-7d3e-4a58-9c21-5e8f0a1d3b72"
+    ClientSideComponentProperties="{&quot;applyOnLoad&quot;:true}">
+  </CustomAction>
+</Elements>

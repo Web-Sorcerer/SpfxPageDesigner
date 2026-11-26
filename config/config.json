@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "page-design-application-customizer": {
+      "components": [
+        {
+          "entrypoint": "./lib/extensions/pageDesign/PageDesignApplicationCustomizer.js",
+          "manifest": "./src/extensions/pageDesign/PageDesignApplicationCustomizer.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "PageDesignApplicationCustomizerStrings": "lib/extensions/pageDesign/loc/{locale}.js"
+  }
+}
